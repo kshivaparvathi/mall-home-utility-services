@@ -1,0 +1,6 @@
+{
+  "name": "Mall & Home Utility Services Aggregator",
+  "description": "Centralized digital platform connecting customers and facility managers with nearby verified local utility service providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
